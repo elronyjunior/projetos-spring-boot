@@ -12,7 +12,7 @@ import lombok.Setter;
 @Entity @Getter @Setter
 public class CartaDeck {
  @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
- private long Id;   
+ private Long Id;   
  @ManyToOne @JoinColumn(name="deck_id")
  private Deck deck_id;
  @ManyToOne @JoinColumn(name="carta_id")
